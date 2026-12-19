@@ -3,7 +3,7 @@
 
 ## 在线访问
 
-https://awmrpg.github.io/usefultools-nav/
+https://usefultools.cc.cd/
 
 ## 本地运行
 
